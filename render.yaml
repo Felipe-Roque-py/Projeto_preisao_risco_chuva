@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: risco-chuvas-jf
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run "Projeto - previsão de risco de chuva.py" --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    plan: free
